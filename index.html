@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA AI | Intelligent Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <div>
+                    <h2>NOVA<span>AI</span></h2>
+                    <small>INTELLIGENCE STUDIO</small>
+                </div>
+            </div>
+
+
+
+            <button class="new-chat" id="newChatBtn" type="button">
+                <span>＋</span> New Chat
+            </button>
+
+
+            <div class="sidebar-label">YOUR WORKSPACE</div>
+
+            <button class="nav-item active" id="chatNav">
+                <span>◈</span> Chat Assistant
+            </button>
+
+            <button class="nav-item" id="exploreNav">
+                <span>✧</span> Explore AI
+            </button>
+
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">N</div>
+                    <div>
+                        <strong>NOVA Assistant</strong>
+                        <small>Powered by Gemini AI</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <header class="topbar">
+                <div class="breadcrumb">
+                    Workspace <span>/</span> AI Assistant
+                </div>
+
+                <div class="online-status">
+                    <span class="status-dot"></span>
+                    Siddhi Auti
+                </div>
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome">
+
+                <div class="orb">
+                    <div class="orb-inner">✦</div>
+                </div>
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    YOUR PERSONAL AI COMPANION
+                </div>
+
+                <h1>
+                    Think beyond.<br>
+                    <span>Discover more.</span>
+                </h1>
+
+                <p>
+                    Welcome to NOVA AI. Ask questions, explore
+                    ideas, solve problems and discover new
+                    possibilities with your intelligent assistant.
+                </p>
+
+                
+            <div class="suggestions">
+
+                <button class="suggestion"
+                        data-prompt="Explain a complex topic in simple English with examples.">
+                    <span>✧</span>
+                    Explain a complex topic
+                </button>
+
+                <button class="suggestion"
+                        data-prompt="Help me write a professional email.">
+                    <span>⌘</span>
+                    Help me write something
+                </button>
+
+                <button class="suggestion"
+                        data-prompt="Give me five creative and unique project ideas.">
+                    <span>✦</span>
+                    Generate creative ideas
+                </button>
+
+            </div>
+
+
+            </section>
+
+
+            <!-- CHAT AREA -->
+            <section class="chat-section">
+
+                <div class="chat-heading">
+                    <div>
+                        <h3>Conversation</h3>
+                        <small>Start a conversation with NOVA</small>
+                    </div>
+
+                    <span class="secure-label">
+                        ✦ AI POWERED
+                    </span>
+                </div>
+
+                <div id="n8n-chat"></div>
+
+            </section>
+
+            <footer>
+                <span>© 2026 NOVA AI</span>
+                <span>Designed with intelligence ✦</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
